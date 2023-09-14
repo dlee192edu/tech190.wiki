@@ -1,0 +1,1 @@
+Started to understand how to use unity with creating objects and logic and ui. Learned how to create physics with rigid body components. Get player input to control player character.
